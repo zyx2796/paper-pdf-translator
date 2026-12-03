@@ -1,0 +1,168 @@
+{
+ "case_id": "attention",
+ "status": "success",
+ "status_reason": "all segments translated and verified; 1 segment(s) flagged for review",
+ "source": {
+  "file": "attention.pdf",
+  "sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+  "pages": 15
+ },
+ "document": {
+  "title": "Attention Is All You Need",
+  "title_zh": "注意力即你所需"
+ },
+ "translation": {
+  "segments": 16,
+  "translated": 16,
+  "language_pair": "en->zh",
+  "chars_source": 2065,
+  "chars_target": 694
+ },
+ "coverage": {
+  "rate": 1.0,
+  "missing": []
+ },
+ "glossary": {
+  "entries": 89,
+  "locked": 65,
+  "coverage": {
+   "locked_terms": 65,
+   "terms_observed": 23,
+   "terms_fully_consistent": 23,
+   "inconsistent": {}
+  }
+ },
+ "verification": {
+  "status": "warn",
+  "fails": 0,
+  "warns": 1,
+  "checks": [
+   {
+    "id": "coverage",
+    "status": "pass",
+    "metric": 1.0,
+    "detail": "segments that carry a translation"
+   },
+   {
+    "id": "glossary",
+    "status": "pass",
+    "metric": 1.0,
+    "detail": "locked terms rendered with the locked Chinese form"
+   },
+   {
+    "id": "numbers",
+    "status": "pass",
+    "metric": 1.0,
+    "detail": "source numbers present in the translation"
+   },
+   {
+    "id": "citations",
+    "status": "pass",
+    "metric": 1.0,
+    "detail": "citation markers preserved"
+   },
+   {
+    "id": "float_refs",
+    "status": "pass",
+    "metric": 1.0,
+    "detail": "figure/table/equation numbers preserved"
+   },
+   {
+    "id": "negation",
+    "status": "pass",
+    "metric": 1.0,
+    "detail": "negation polarity preserved"
+   },
+   {
+    "id": "qualifiers",
+    "status": "pass",
+    "metric": 1.0,
+    "detail": "strong qualifiers kept (warning level)"
+   },
+   {
+    "id": "untranslated",
+    "status": "pass",
+    "metric": 1.0,
+    "detail": "no long English residue"
+   },
+   {
+    "id": "placeholders",
+    "status": "pass",
+    "metric": 1.0,
+    "detail": "no unrestored placeholder"
+   }
+  ],
+  "review_queue": [
+   {
+    "seg_id": "S009",
+    "page": 1,
+    "level": "warn",
+    "check": "qualifier",
+    "detail": "strong qualifier may have been dropped"
+   }
+  ]
+ },
+ "contract": {
+  "translated_title": {
+   "status": "provided",
+   "value": "注意力即你所需"
+  },
+  "translated_abstract": {
+   "status": "answered",
+   "value": "主流的序列转换模型基于复杂的循环或卷积神经网络，其中包含一个编码器和一个解码器。性能最好的模型还通过注意力机制把编码器和解码器连接起来。我们提出一种新的简洁网络架构——变换器（Transformer），它仅基于注意力机制，完全摒弃了循环与卷 ..."
+  },
+  "glossary": {
+   "status": "provided",
+   "value": 89
+  },
+  "segments": {
+   "status": "provided",
+   "value": 16
+  },
+  "qa": {
+   "status": "provided",
+   "value": "warn"
+  },
+  "uncertainty": {
+   "status": "provided",
+   "value": [
+    {
+     "seg_id": "S009",
+     "page": 1,
+     "check": "qualifier",
+     "level": "warn",
+     "detail": "strong qualifier may have been dropped"
+    }
+   ]
+  }
+ },
+ "evidence": {
+  "policy": "every segment carries page (1-based) + bbox + block id; see segments.jsonl and bilingual.md"
+ },
+ "uncertainty": [
+  {
+   "seg_id": "S009",
+   "page": 1,
+   "check": "qualifier",
+   "level": "warn",
+   "detail": "strong qualifier may have been dropped"
+  }
+ ],
+ "artifacts": {
+  "bilingual_md": "bilingual.md",
+  "translated_md": "translated.md",
+  "bilingual_html": "bilingual.html",
+  "bilingual_json": "bilingual.json",
+  "qa_report": "qa_report.json",
+  "review_md": "review_checklist.md",
+  "segments": "work\\segments.json",
+  "glossary": "work\\glossary.csv",
+  "translations": "..\\tr_abs_zh.json"
+ },
+ "run": {
+  "started": "2026-12-03T14:10:39+08:00",
+  "tool": "pdftrans 1.0",
+  "finished": "2026-12-03T14:11:47+08:00"
+ },
+ "_example": "EXAMPLE OUTPUT - illustrative only, not an official case result."
+}

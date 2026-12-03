@@ -1,0 +1,20 @@
+{
+  "translations": [
+    {"seg_id": "S001", "target_text": "注意力即你所需", "rationale": "标题按通行中译；术语 attention -> 注意力"},
+    {"seg_id": "S002", "target_text": "摘要", "rationale": "章节标题"},
+    {"seg_id": "S003", "target_text": "主流的序列转换模型基于复杂的循环或卷积神经网络，其中包含一个编码器和一个解码器。", "rationale": "sequence transduction models 译为「序列转换模型」，锁定 序列/卷积神经网络/编码器/解码器"},
+    {"seg_id": "S004", "target_text": "性能最好的模型还通过注意力机制把编码器和解码器连接起来。", "rationale": "attention mechanism -> 注意力机制"},
+    {"seg_id": "S005", "target_text": "我们提出一种新的简洁网络架构——变换器（Transformer），它仅基于注意力机制，完全摒弃了循环与卷积。", "rationale": "solely 用「仅」保留限定；Transformer 首次出现保留英文原名"},
+    {"seg_id": "S006", "target_text": "在两个机器翻译任务上的实验表明，这些模型质量更优，同时更易于并行化，所需训练时间显著减少。", "rationale": "experiments -> 实验，training -> 训练"},
+    {"seg_id": "S007", "target_text": "我们的模型在 WMT ⟦P002⟧ 英德翻译任务上取得 ⟦P001⟧ BLEU，较包括集成模型在内的现有最佳结果提升超过 ⟦P003⟧ BLEU。", "rationale": "数字与会议年份由占位符保护原样回填"},
+    {"seg_id": "S008", "target_text": "在 WMT ⟦P001⟧ 英法翻译任务上，我们的模型用八块 GPU 训练 ⟦P003⟧ 天，单模型即取得 ⟦P002⟧ 的 BLEU 分数，创下新的最先进水平，而训练成本仅为文献中最佳模型的一小部分。", "rationale": "state-of-the-art -> 最先进水平；数字全部经占位符回填"},
+    {"seg_id": "S009", "target_text": "我们进一步证明，变换器能很好地泛化到其他任务：将其成功用于英语成分句法分析，无论训练数据充足还是有限。", "rationale": "constituency parsing -> 成分句法分析"},
+    {"seg_id": "S010", "target_text": "∗同等贡献。署名顺序随机。", "rationale": "脚注符号保留"},
+    {"seg_id": "S011", "target_text": "Jakob 提出用自注意力替代 RNN，并启动了评估这一想法的工作。", "rationale": "self-attention -> 自注意力"},
+    {"seg_id": "S012", "target_text": "Ashish 与 Illia 一起设计并实现了最初的变换器模型，并深度参与了本工作的各个环节。", "rationale": ""},
+    {"seg_id": "S013", "target_text": "Noam 提出了缩放点积注意力、多头注意力与无参数的位置表示，并成为几乎参与每个细节的另一位成员。", "rationale": "scaled dot-product attention 按字面译，multi-head attention -> 多头注意力"},
+    {"seg_id": "S014", "target_text": "Niki 在我们最初的代码库与 tensor2tensor 中设计、实现、调优并评估了无数模型变体。", "rationale": "tensor2tensor 为专名，保留"},
+    {"seg_id": "S015", "target_text": "Llion 也尝试了新的模型变体，负责最初的代码库，以及高效推理与可视化。", "rationale": ""},
+    {"seg_id": "S016", "target_text": "Lukasz 与 Aidan 花费无数漫长时日设计并实现 tensor2tensor 的各个部分，用它取代了早先的代码库，大幅改善结果，并极大加速了我们的研究。", "rationale": "results -> 结果"}
+  ]
+}

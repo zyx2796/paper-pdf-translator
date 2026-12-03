@@ -1,0 +1,34 @@
+# Resource entry point for the execution container.
+# Paths are relative to this directory unless absolute.
+name: paper-translator
+entrypoint: scripts/pdftrans.py
+runtime:
+  python: ">=3.10"
+  packages:
+    - name: pymupdf            # required, pinned range in requirements.txt
+      install: pip install "pymupdf>=1.23,<2"
+      provides: [pdf-text, pdf-bbox, pdf-table, pdf-render]
+  optional:
+    - name: tesseract          # only for pages without a text layer
+      env: PDFLENS_OCR_CMD
+files:
+  - path: scripts/pdftrans.py
+    role: cli
+  - path: scripts/pdftrans/
+    role: package
+  - path: scripts/pdflens/
+    role: package            # vendored layout-aware PDF parser (same author)
+  - path: resources/glossary_seed.csv
+    role: data               # 155 curated EN->ZH terms
+  - path: examples/
+    role: example
+paths:
+  case: /input/case.json
+  task: /input/task.md
+  material: /input            # the PDF(s)
+  work: /app/work
+  output: /app/output
+limits:
+  skill_files: 50
+  bytes_per_file: 512000
+  bytes_total: 2097152

@@ -1,0 +1,119 @@
+{
+ "status": "warn",
+ "segments": 16,
+ "translated": 16,
+ "missing": [],
+ "fails": 0,
+ "warns": 1,
+ "checks": [
+  {
+   "id": "coverage",
+   "status": "pass",
+   "metric": 1.0,
+   "detail": "segments that carry a translation"
+  },
+  {
+   "id": "glossary",
+   "status": "pass",
+   "metric": 1.0,
+   "detail": "locked terms rendered with the locked Chinese form"
+  },
+  {
+   "id": "numbers",
+   "status": "pass",
+   "metric": 1.0,
+   "detail": "source numbers present in the translation"
+  },
+  {
+   "id": "citations",
+   "status": "pass",
+   "metric": 1.0,
+   "detail": "citation markers preserved"
+  },
+  {
+   "id": "float_refs",
+   "status": "pass",
+   "metric": 1.0,
+   "detail": "figure/table/equation numbers preserved"
+  },
+  {
+   "id": "negation",
+   "status": "pass",
+   "metric": 1.0,
+   "detail": "negation polarity preserved"
+  },
+  {
+   "id": "qualifiers",
+   "status": "pass",
+   "metric": 1.0,
+   "detail": "strong qualifiers kept (warning level)"
+  },
+  {
+   "id": "untranslated",
+   "status": "pass",
+   "metric": 1.0,
+   "detail": "no long English residue"
+  },
+  {
+   "id": "placeholders",
+   "status": "pass",
+   "metric": 1.0,
+   "detail": "no unrestored placeholder"
+  }
+ ],
+ "per_segment": [
+  {
+   "seg_id": "S001",
+   "page": 1,
+   "status": "pass",
+   "issues": []
+  },
+  {
+   "seg_id": "S002",
+   "page": 1,
+   "status": "pass",
+   "issues": []
+  },
+  {
+   "seg_id": "S003",
+   "page": 1,
+   "status": "pass",
+   "issues": []
+  },
+  {
+   "seg_id": "S004",
+   "page": 1,
+   "status": "pass",
+   "issues": []
+  },
+  {
+   "seg_id": "S005",
+   "page": 1,
+   "status": "pass",
+   "issues": []
+  },
+  {
+   "seg_id": "S006",
+   "page": 1,
+   "status": "pass",
+   "issues": []
+  }
+ ],
+ "review_queue": [
+  {
+   "seg_id": "S009",
+   "page": 1,
+   "level": "warn",
+   "check": "qualifier",
+   "detail": "strong qualifier may have been dropped"
+  }
+ ],
+ "glossary_coverage": {
+  "locked_terms": 65,
+  "terms_observed": 23,
+  "terms_fully_consistent": 23,
+  "inconsistent": {}
+ },
+ "duplicates": [],
+ "_example": "EXAMPLE OUTPUT - illustrative only, not an official case result."
+}

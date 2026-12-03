@@ -1,0 +1,14 @@
+{
+  "case_id": "example-translate-001",
+  "task": "把论文标题与摘要译成中文：术语全篇统一，逐段与原文对应，给出每段依据；译不准的地方要标出来。",
+  "material": {"pdf": "attention.pdf"},
+  "target_language": "zh",
+  "output_contract": {
+    "translated_title": "标题译名",
+    "translated_abstract": "摘要译文（全文，不省略）",
+    "glossary": "实际生效的术语表",
+    "segments": "段落数",
+    "qa": "自动核验结论",
+    "uncertainty": "需要人工确认的段落"
+  }
+}
