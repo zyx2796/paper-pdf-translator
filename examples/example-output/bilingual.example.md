@@ -1,5 +1,5 @@
 <!-- EXAMPLE OUTPUT - produced by running this skill on a real arXiv paper -->
-<!-- (Attention Is All You Need, abstract section). Illustrative only: it is not an -->
+<!-- (Attention Is All You Need, abstract section). Illustrative only: not an -->
 <!-- official case result and not a pre-made answer. -->
 
 ---
@@ -71,6 +71,8 @@ translator: agent + pdftrans guardrails (glossary lock, placeholder protection)
 **S006 · p1**
 
 > Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train.
+
+在两个机器翻译任务上的实验表明，这些模型质量更优，同时更易于并行化，所需训练时间显著减少。
 
 
 ... (truncated; the full file has 16 segments) ...
