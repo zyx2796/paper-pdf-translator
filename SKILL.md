@@ -180,5 +180,6 @@ scripts/pdftrans.py          CLI: probe / ingest / apply / verify / validate / s
 scripts/pdftrans/            segment, terms, protect, verify, render, result
 scripts/pdflens/             vendored layout-aware PDF parser (same author)
 scripts/selftest.py          guardrail test: breaks a translation 8 ways, expects 8 catches
+src/reproduce.py             container adapter: /input → ingest → (translate) → apply → /app/output
 examples/                    a real run on a public paper, marked as example
 ```

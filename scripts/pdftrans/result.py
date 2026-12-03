@@ -149,6 +149,19 @@ def finalize(out_dir: str, case: dict, bundle: dict, segments: list, glossary: l
         contract = {"note": "case.json declared no output_contract; the translation itself is the answer"}
     doc["contract"] = contract
 
+    # an unanswered contract field makes the deliverable incomplete, so the status
+    # has to agree with `validate`: a green status next to a red validation is the
+    # kind of contradiction a reviewer will (rightly) stop trusting
+    unanswered = [k for k, v in contract.items()
+                  if isinstance(v, dict) and v.get("status") == "requires_reading"]
+    if unanswered:
+        note = f"{len(unanswered)} contract field(s) still need reading: {', '.join(unanswered[:4])}"
+        if doc["status"] == "success":
+            doc["status"] = "partial"
+            doc["status_reason"] = f"translation verified, but {note}"
+        else:
+            doc["status_reason"] = f"{doc['status_reason']}; {note}"
+
     write_json(result_path, doc)
     return doc
 

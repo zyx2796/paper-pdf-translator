@@ -31,12 +31,14 @@
 
 | value | meaning | who sets it |
 |---|---|---|
-| `success` | every segment translated, no failing check | `apply` |
-| `partial` | segments missing, or a check failed | `apply` |
+| `success` | every segment translated, no failing check, no contract field left `requires_reading` | `apply` |
+| `partial` | segments missing, a check failed, or a contract field is still `requires_reading` | `apply` |
 | `failed` | file unreadable, or no translatable text | `ingest` / `apply` |
 
 `success` may still carry warnings. They are enumerated in `uncertainty` and in
-`review_checklist.md`; a warning never hides behind a green status.
+`review_checklist.md`; a warning never hides behind a green status. An unanswered
+contract field downgrades the run on purpose: `status` and `validate` must never
+disagree, otherwise the reviewer has to guess which one to believe.
 
 ## contract
 

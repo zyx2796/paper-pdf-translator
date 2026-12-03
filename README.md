@@ -44,6 +44,16 @@ python3 scripts/pdftrans.py apply -o out --translations out/work/translations.js
 python3 scripts/pdftrans.py validate -o out --case /input/case.json
 ```
 
+In a container (material in `/input`, output in `/app/output`) the same flow is one
+call — `src/reproduce.py` runs `ingest`, and `apply` as soon as a translations file
+is present. Without one it stops after `ingest` and prints what to translate rather
+than emitting a plausible-looking empty translation:
+
+```bash
+python3 src/reproduce.py --input /input --output /app/output
+python3 src/reproduce.py --input /input --output /app/output --translations /input/translations.json
+```
+
 ## Output
 
 ```
